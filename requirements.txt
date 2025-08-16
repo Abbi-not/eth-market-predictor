@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+plotly>=5.22
+streamlit>=1.36
+pmdarima>=2.0
+# prophet is optional; install with:
+# pip install prophet

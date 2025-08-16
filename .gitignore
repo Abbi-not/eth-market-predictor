@@ -1,0 +1,18 @@
+# Ignore Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment
+.venv/
+
+# Ignore environment & local settings
+.env
+
+# Ignore data (you can remove this if you want CSVs in GitHub)
+data/
+
+# Ignore OS stuff
+.DS_Store
+Thumbs.db
